@@ -1,0 +1,12 @@
+{
+  "name": "janeway",
+  "owner": { "name": "Janeway Technology" },
+  "plugins": [
+    {
+      "name": "janeway",
+      "description": "Janeway Cloud mit Claude Code: MCP-Server und Anleitung",
+      "version": "0.1.0",
+      "source": "./janeway"
+    }
+  ]
+}

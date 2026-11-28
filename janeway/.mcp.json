@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "janeway": {
+      "type": "http",
+      "url": "https://api.janeway.io/mcp"
+    }
+  }
+}
